@@ -95,7 +95,7 @@ function reset(){
  slider('fog','density','Density',0,2,.09)
  slider('fog','frequency','Gradient frequency',.1,10,3)
 }
-$('save').onclick=()=>{const a=document.createElement('a');a.download='folds.png';a.href=canvas.toDataURL();a.click()}
+$('save').onclick=()=>{const a=document.createElement('a');a.download='manyfolds.png';a.href=canvas.toDataURL();a.click()}
 $('hide').onclick=()=>{$('hide').textContent=document.body.classList.toggle('clean')?'Show controls':'Hide controls'}
 $('shape').onchange=()=>{geometry();home()}
 $('spp').onchange=invalidate;$('reset').onclick=reset;$('home').onclick=home

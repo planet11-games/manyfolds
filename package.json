@@ -1,6 +1,6 @@
 {
-  "name": "folds",
-  "version": "1.0.0",
+  "name": "manyfolds",
+  "version": "1.0.1",
   "description": "Interactive WebGL fractal explorer with volumetric matcaps and progressive sampling",
   "scripts": {
     "test": "node test.mjs",

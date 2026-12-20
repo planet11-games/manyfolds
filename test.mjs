@@ -4,7 +4,7 @@ import {chromium} from 'playwright'
 const browser=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--no-sandbox','--enable-unsafe-swiftshader']})
 const p=await browser.newPage({viewport:{width:930,height:650}})
 p.on('console',m=>console.log(m.text().slice(0,500)));p.on('pageerror',console.error)
-await p.goto('http://localhost:3000')
+await p.goto(process.env.TEST_URL ?? 'http://localhost:3000')
 await p.selectOption('#spp','1')
 for(let i=0;i<4;i++){
  await p.selectOption('#shape',{index:i})
