@@ -1,0 +1,18 @@
+{
+  "name": "folds",
+  "version": "1.0.0",
+  "description": "Interactive WebGL fractal explorer with volumetric matcaps and progressive sampling",
+  "scripts": {
+    "test": "node test.mjs",
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "three": "^0.180.0"
+  },
+  "private": true
+}
